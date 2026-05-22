@@ -129,7 +129,7 @@ To set up and run this project locally:
 3. **Environment Variables**:
    - Create a `.env` file in the root directory and add the following:
      ```env
-     MONGO_URI=mongodb+srv://ry04frost_db_user:7g8bPIhOFKvRJ6fy@cluster0.d0qq5qf.mongodb.net/?appName=Cluster0
+     MONGO_URI=you_key
      JWT_SECRET=your_jwt_secret
      STRIPE_API_KEY=your_stripe_api_key
      RAZORPAY_API_KEY=your_razorpay_api_key
